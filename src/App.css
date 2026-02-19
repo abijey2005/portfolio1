@@ -1,0 +1,94 @@
+
+
+.bg-primary{
+ background: linear-gradient(
+135deg,
+#020617 0%,
+#0f172a 25%,
+#1e3a8a 50%,
+#2563eb 75%,
+#38bdf8 100%
+);
+
+
+
+}
+.bg-secondary{
+background: linear-gradient(
+  135deg,
+#020617 0%,
+#0f172a 25%,
+#1e3a8a 50%,
+#061535 75%,
+#000b0f 100%
+);
+
+}
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .desktop-nav {
+    display: block;
+  }
+}
+
+.hero-font {
+
+    font-family: "Sriracha", cursive;
+}
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.nav-active {
+  color: #e6800c;
+}
+
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: #f59e0b;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-active::after {
+  width: 100%;
+}
+.auto-rotate {
+  animation: rotate 5s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.text-co{
+  color: #2563eb;
+  
+}
+
